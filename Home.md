@@ -1,4 +1,4 @@
-**# Welcome to the Statistics_java wiki!**
+**Welcome to the Statistics_java wiki!**
 
 **Introducción:**
 
