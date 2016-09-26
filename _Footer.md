@@ -1,0 +1,1 @@
+**¡Filosofía Open Source, mentalidad comercial, espíritu humano!**
