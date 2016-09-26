@@ -1,4 +1,4 @@
 * [Bienvenida](https://github.com/Brayan2016Linux/Statistics_java/wiki)
 * Uso de la librería
 * Elementos incluidos
-* Revisión de historia
+* [Revisión histórica](https://github.com/Brayan2016Linux/Statistics_java/wiki/Revisi%C3%B3n-hist%C3%B3rica)
