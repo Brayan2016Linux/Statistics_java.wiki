@@ -26,7 +26,7 @@ El análisis de variables cuantitativas posee las siguientes funciones, tanto de
 * **variationCoefficientSigma**: devuelve el valor del coeficiente de variación para una distribución.
 * **variationCoefficientNormal**: devuelve el valor del coeficiente de variación para una muestra.
 
-** Coeficiente de Pearson: **
+**Coeficiente de Pearson:**
 
 Medida de relación entre dos variables cuantitativas.
 
