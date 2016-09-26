@@ -12,19 +12,27 @@ Una vez importada, se crea la instancia necesaria para el análisis:
 
 `StatisticsValues myAnalysis = new StatisticsValues();`
 
-Luego se construyen las variables con los tipos adecuados, en esta versión soporta únicamente Double y List<Double>.
+Luego se construyen las variables con los tipos adecuados, en esta versión soporta únicamente _Double_ y _List<Double>_.
+
+_Ejemplo 1:_ Lista de datos ordenada:
 
 `System.out.println("Lista valores ordenada:");`
 
 `List<Double> myValuesOrdered = myAnalysis.orderedValues(myValues);`
 
 `printValues(myValuesOrdered);`
+
+
+_Ejemplo 2:_ Lista de cuartiles:
         
  `List<Double> myQuartiles = myAnalysis.quartile(myValues);`
 
  `System.out.println("Los cuartiles son :");`
 
  `printValues(myQuartiles);`
+
+
+_Ejemplo 3:_ Cálculo de percentiles
         
  `System.out.println("Percentil Académico 75%: ");`
 
