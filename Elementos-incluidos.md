@@ -4,7 +4,7 @@
 
 El análisis de variables cuantitativas posee las siguientes funciones, tanto descriptivo como estudio de medidas de tendencia central, de posición y relación.
 
-* **orderedValues**
+* **orderedValues**: devuelve una lista ordenada de datos en forma ascendente
 * **PercentileR6**: o percentil académico, normalmente utilizado en los cursos de estadística básica.
 * **PercentileR7**: utilizado en las hojas de cáculo como Excel y Calc.
 * **PercentileR8**: utilizado en programas como Maple-7.
