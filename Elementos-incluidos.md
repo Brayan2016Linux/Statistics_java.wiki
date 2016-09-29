@@ -35,3 +35,13 @@ Medida de relación entre dos variables cuantitativas.
 * **pearsonNormalXY**: devuelve el valor del coeficiente de Pearson para una muestra de dos variables cuantitativas.
 * **sumValueXY**: devuelve la suma de los productos de dos variables cuantitativas.
 
+**Valores de Frecuencia:**
+
+La frecuencia es el número de veces que un dato se repite ya sea dentro de un intervalo de clase para las variables cuantitativas como en una categoría para las variables cualitativas, por lo tanto la librería debe devolver los elementos necesarios para confeccionar tablas de diferente tipo según la naturaleza de las variables.
+
+* **inferiorLimitClass**: devuelve los límites inferiores de un intervalo de clase.
+* **superiorLimitClass**: devuelve los límites superiores de un intervalo de clase.
+* **quantitativeVariableFrequency**: devuelve los valores de la frecuencia para cada intervalo de clase.
+* **classRange**: calcula la amplitud de cada intervalo de clase, cuando el usuario ingresa el número de clases deseada
+* **qualitativeVariableClass**: devuelve las categorías que se utilizarán para clasificar las observaciones de las variables cualitativas
+* **qualitativeVariableFrequency**: devuelve la frecuencia de cada una de las categorías de las variables cualitativas
