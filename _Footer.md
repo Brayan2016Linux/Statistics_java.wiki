@@ -1,1 +1,1 @@
-**¡Filosofía Open Source, mentalidad comercial, espíritu humano!**
+**¡Crear soluciones, mentalidad comercial, espíritu humano!**
