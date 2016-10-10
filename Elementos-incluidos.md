@@ -45,6 +45,16 @@ La frecuencia es el número de veces que un dato se repite ya sea dentro de un i
 * **inferiorLimitClass**: devuelve los límites inferiores de un intervalo de clase.
 * **superiorLimitClass**: devuelve los límites superiores de un intervalo de clase.
 * **quantitativeVariableFrequency**: devuelve los valores de la frecuencia para cada intervalo de clase.
-* **classRange**: calcula la amplitud de cada intervalo de clase, cuando el usuario ingresa el número de clases deseada
-* **qualitativeVariableClass**: devuelve las categorías que se utilizarán para clasificar las observaciones de las variables cualitativas
-* **qualitativeVariableFrequency**: devuelve la frecuencia de cada una de las categorías de las variables cualitativas
+* **classRange**: calcula la amplitud de cada intervalo de clase, cuando el usuario ingresa el número de clases deseada.
+* **qualitativeVariableClass**: devuelve las categorías que se utilizarán para clasificar las observaciones de las variables cualitativas.
+* **qualitativeVariableFrequency**: devuelve la frecuencia de cada una de las categorías de las variables cualitativas.
+* **totalNumberOfValues**: devuelve en número de datos de un vector o lista.
+* **numberOfRowsMatrix**: devuelve en número de filas de una matriz de contingencia.
+* **numberOfColumnMatrix**: devuelve el núemro de columnas de una matriz de contingencia.
+* **contingencyMatrixFrequency**: devuelve las entradas de una tabla de contingencia en forma de matriz.
+* **sumOfRowsContingencyMatrix**: devuelve una lista con la suma de cada fila de la matriz de la tabla contingencia.
+* **sumOfColumnsContingencyMatrix**: devuelve una lista con la suma de cada columna de la matriz de la tabla contingencia.
+* **squareChiIndexContingencyMatrix**: devuelve la matriz de índices de asociación del coeficiente de chi-cuadrado de dos conjuntos de variables cualitativas.
+* **squareChiIndexContingency**: devuelve índice del coeficiente de chi-cuadrado de dos conjuntos de variables cualitativas.
+* **pearsonCoefficientOfContingency**: devuelve el coeficiente de Pearson de dos conjuntos de variables cualitativas.
+* **chuprovCoefficientOfContingency**: devuelve el coeficiente de Chuprov de dos conjuntos de variables cualitativas.
