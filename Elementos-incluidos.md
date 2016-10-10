@@ -25,6 +25,9 @@ El análisis de variables cuantitativas posee las siguientes funciones, tanto de
 * **varianceDesviationNormal**: devuelve el valor de la variancia para una muestra.
 * **variationCoefficientSigma**: devuelve el valor del coeficiente de variación para una distribución.
 * **variationCoefficientNormal**: devuelve el valor del coeficiente de variación para una muestra.
+* **normalizedValue**: devuelve el valor normal (x - promedio) / desviación estándar
+* **normalizedListOfData**: devuelve una lista con los valores normalizados conociendo media y desviación estándar
+* **normalizedListTStudend**: devuelve la lista normalizada utilizando los valores de la muestra.
 
 **Coeficiente de Pearson:**
 
